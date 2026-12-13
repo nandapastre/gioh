@@ -311,3 +311,23 @@ body::before{content:"";position:fixed;inset:0;z-index:100;pointer-events:none;o
 .btn:active{transform:translateY(1px) scale(.98)}
 /* ritmo: transições com a mesma curva */
 .btn,.link,.door,.duo a,.pcard .shot,.stamp,.sum a,.rows a{transition-timing-function:var(--ease)}
+
+/* ============ portfólio por categoria ============ */
+.cats{display:flex;flex-wrap:wrap;gap:8px;margin-top:32px}
+.cats a{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 8px 0 18px;border-radius:999px;border:1.5px solid var(--line);text-decoration:none;font:500 15px var(--sans);transition:border-color .2s var(--ease),background .2s}
+.cats a:hover{border-color:var(--ink);background:var(--card)}
+.cats span{display:grid;place-items:center;min-width:28px;height:28px;border-radius:999px;background:var(--wineB);color:#F4EFE7;font:500 12px var(--mono)}
+.catsec{padding:clamp(64px,9vw,112px) 0}
+.caso{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start;padding-top:clamp(28px,4vw,48px);border-top:1.5px solid var(--ink)}
+.caso+.caso{margin-top:clamp(48px,6vw,80px)}
+.caso>.shot{display:block;position:sticky;top:100px}
+.caso h3{font-size:clamp(36px,4vw,56px);margin:8px 0 22px}
+.caso h3 a{text-decoration:none}.caso h3 a:hover{color:var(--wine)}
+.caso p:not(.tag){color:var(--mute);margin:0}
+.caso .tag{margin-bottom:8px}
+.ficha{display:grid;grid-template-columns:auto minmax(0,1fr);margin:0;border-top:1px solid var(--line)}
+.ficha dt,.ficha dd{margin:0;padding:11px 0;border-bottom:1px solid var(--line)}
+.ficha dt{font:500 12px/1.9 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mute);padding-right:28px}
+.ficha dd{font-size:16px}
+@media(max-width:860px){.caso{grid-template-columns:1fr}.caso>.shot{position:static}}
+.caso>.shot{text-decoration:none;color:inherit}
