@@ -4,152 +4,198 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>gioh/ · sites sob medida</title>
-<meta name="claude:search" content="Página inicial do site de um pequeno estúdio de criação de sites, organizada como um sumário: apresentação curta, lista das páginas do site, grade de projetos, lista de serviços, etapas e atalhos para o plano de gestão e o sobre. Visual editorial em papel linho, títulos serifados e detalhes em vinho.">
+<meta name="claude:search" content="Página inicial de um pequeno estúdio de sites, construída em torno do caractere barra: navegação em forma de caminho de pastas, seções com cortes diagonais, serviços como pastas e um passo a passo em formato de conversa. Paleta argila rosada com vinho, títulos em Fraunces.">
 <meta name="description" content="A gioh/ cria sites institucionais, landing pages, lojas e sistemas sob medida para pequenos negócios.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..700,0..100,0..1;1,9..144,300..700,0..100,0..1&family=Inter+Tight:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<div class="prog" aria-hidden="true"><i id="prog"></i></div>
 <header class="top"><div class="wrap">
   <a class="logo" href="index.html" aria-label="gioh/ — página inicial">gioh<b>/</b></a>
-  <nav class="menu" id="menu" aria-label="Principal"><ul><li><a href="index.html" aria-current="page">Início</a></li><li><a href="servicos.html">Serviços</a></li><li><a href="portfolio.html">Portfólio</a></li><li><a href="como-funciona.html">Como funciona</a></li><li><a href="gestao.html">Plano de gestão</a></li><li><a href="sobre.html">Sobre</a></li></ul><a class="btn" href="contato.html">Pedir orçamento</a></nav>
-  <div class="btns" style="gap:8px"><a class="btn cta" href="contato.html">Pedir orçamento</a>
-  <button class="burger" aria-expanded="false" aria-controls="menu"><span aria-hidden="true"></span><b>Menu</b></button></div>
+  <nav class="trail" aria-label="Principal"><a href="index.html" aria-current="page">início</a><span aria-hidden="true">/</span><a href="servicos.html">serviços</a><span aria-hidden="true">/</span><a href="portfolio.html">portfólio</a><span aria-hidden="true">/</span><a href="como-funciona.html">como-funciona</a><span aria-hidden="true">/</span><a href="gestao.html">gestão</a><span aria-hidden="true">/</span><a href="sobre.html">sobre</a></nav>
+  <a class="btn cta" href="contato.html">Pedir orçamento <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
 </div></header>
 <main id="conteudo">
 
 <style>
-.intro{padding:clamp(28px,4vw,56px) 0 clamp(36px,4vw,56px);border-bottom:1px solid var(--line)}
-.intro .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,96px);align-items:start}
-.intro h1{font-size:var(--t-display);line-height:1;letter-spacing:-.025em;margin-bottom:16px}
-.intro .lead{margin-bottom:28px}
-.sum{list-style:none;margin:0;padding:0;border-top:1.5px solid var(--ink)}
-.sum a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;align-items:center;padding:11px 4px;border-bottom:1px solid var(--line);text-decoration:none;transition:background .2s,padding .2s}
-.sum a:hover{background:var(--bg2);padding-inline:14px}
-.sum b{font:400 var(--t-h4)/1.1 var(--serif)}
-.sum span{grid-column:1;font-size:14.5px;color:var(--mute)}
-.sum .arr{grid-row:1/3;grid-column:2;color:var(--wine);width:22px;height:22px}
-.sum a:hover b{color:var(--wine)}
-.mini{display:flex;flex-wrap:wrap;gap:10px 22px;font-size:15px;color:var(--mute)}
-.mini a{color:var(--ink)}
-@media(max-width:860px){.intro .wrap{grid-template-columns:1fr}}
-.sec{padding:var(--sp-sec) 0}
-.shead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px;margin-bottom:clamp(20px,3vw,32px)}
-.shead h2{font-size:var(--t-h2)}
-.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
-.g4 .pcard h3{font-size:clamp(24px,2.2vw,30px)}
-.g4 .pcard p:not(.tag){display:none}
-@media(max-width:1000px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:520px){.g4{grid-template-columns:1fr}}
-.rows{border-top:1.5px solid var(--ink)}
-.rows a{display:grid;grid-template-columns:44px minmax(0,1fr) minmax(0,1.3fr) auto;gap:18px;align-items:center;padding:14px 4px;border-bottom:1px solid var(--line);text-decoration:none;transition:background .2s}
-.rows a:hover{background:var(--bg2)}
-.rows svg.i{width:34px;height:34px;stroke:var(--wine);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-.rows b{font:400 var(--t-h4)/1.1 var(--serif)}
-.rows span{color:var(--mute);font-size:15.5px}
-.rows .arr{color:var(--wine)}
-@media(max-width:760px){.rows a{grid-template-columns:40px minmax(0,1fr) auto}.rows span{grid-column:2}.rows .arr{grid-row:1/3;grid-column:3}.rows svg.i{grid-row:1/3}}
-.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;counter-reset:s}
-.flow li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;counter-increment:s;position:relative}
-.flow li::before{content:counter(s);font:italic 400 32px/1 var(--serif);color:var(--wine);display:block;margin-bottom:4px}
-.flow b{font:400 var(--t-h4)/1.1 var(--serif);display:block;margin-bottom:4px}
-.flow span{font-size:14.5px;color:var(--mute)}
-@media(max-width:860px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.show{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,3vw,40px)}
-.feat{text-decoration:none;display:flex;flex-direction:column;gap:22px}
-.feat .cap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end}
-.feat h3{font-size:clamp(34px,3.6vw,52px)}.feat .tag{color:var(--wine);margin-bottom:10px}.feat p:not(.tag){color:var(--mute);margin:0;font-size:15.5px}
-.side{display:grid;gap:18px;align-content:start}
-.prow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:center;text-decoration:none;padding-bottom:18px;border-bottom:1px solid var(--line)}
-.prow:last-child{border:0}
-.prow h3{font-size:clamp(22px,2vw,28px);margin:6px 0 10px}.prow .tag{color:var(--wine);margin:0}
-.feat:hover h3,.prow:hover h3{color:var(--wine)}h3{transition:color .25s}
-@media(max-width:900px){.show{grid-template-columns:1fr}.feat .cap{grid-template-columns:1fr;gap:10px}}
-@media(max-width:480px){.prow{grid-template-columns:42% 1fr;gap:14px}}
-.scene{position:relative;overflow:hidden;background:var(--bg2);height:clamp(420px,62vh,600px);border-bottom:1px solid var(--line)}
-.paper-grid{position:absolute;inset:-20% 0;background:linear-gradient(var(--line) 1px,transparent 1px) 0 0/54px 54px,linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/54px 54px;opacity:.7}
-.bigword{position:absolute;left:0;top:50%;margin:0;translate:0 -50%;white-space:nowrap;font:400 clamp(140px,22vw,320px)/1 var(--serif);letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1.5px color-mix(in srgb,var(--wine) 45%,transparent)}
-.bigword em{-webkit-text-stroke:0;color:color-mix(in srgb,var(--wine) 14%,transparent)}
-.sc{position:relative;height:100%}
-.L{position:absolute;will-change:transform}
-.win{left:clamp(16px,6vw,90px);top:16%;width:min(62%,700px)}
-.ph{right:clamp(16px,8vw,130px);top:14%;width:clamp(130px,17vw,220px)}
-.phone{aspect-ratio:9/18.5;background:#141012;border-radius:34px;padding:9px;box-shadow:0 40px 60px -30px rgba(20,16,18,.6)}
-.sc2{height:100%;border-radius:26px;background:#F7F4EF;padding:26px 14px;display:flex;flex-direction:column;gap:9px;color:#1E1E1E}
-.pn{font:400 clamp(20px,2.2vw,28px)/.95 var(--serif)}.pn em{color:#8E2C48}
-.pl{height:7px;border-radius:4px;background:#1E1E1E;opacity:.15}.pl.s{width:65%}
-.pc{height:22%;border-radius:12px;background:#ECE6DE}.pb{margin-top:auto;height:30px;border-radius:15px;background:#141012}
-.ch{left:clamp(10px,3vw,40px);top:8%}.ch2{right:clamp(10px,24vw,330px);top:12%}
-.chip.wine{background:#8E2C48}.chip.wine::after{background:#8E2C48;left:auto;right:26px}
-.st{left:46%;bottom:12%;rotate:-6deg}
-.st .stamp>div{padding:20px 26px;gap:0;align-items:center;text-align:center;font:500 12px/1.3 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
-.st b{font:italic 400 34px/1 var(--serif);letter-spacing:-.01em;text-transform:none;color:var(--wine);margin:4px 0}
-.wax{right:clamp(110px,22vw,320px);bottom:14%}
-.seal{width:96px;height:96px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#a84462,#8E2C48 55%,#6b1d34);display:grid;place-items:center;color:#F4EFE7;font:400 40px/1 var(--serif);box-shadow:0 14px 28px -12px rgba(110,25,50,.7),inset 0 0 0 6px rgba(255,255,255,.08);rotate:-12deg}
-.scene .cap>*{background-color:var(--bg2);padding:6px 10px;border-radius:6px}.scene .cap{z-index:3;position:absolute;left:0;right:0;bottom:22px;display:flex;justify-content:space-between;align-items:center;gap:16px}.scene .cap .eyebrow{margin:0}
-@media(max-width:760px){.scene{height:440px}.win{width:86%;left:4%;top:20%}.ph{width:110px;right:4%;top:34%}.ch{top:5%}.ch2{display:none}.st{left:6%;bottom:16%}.st b{font-size:26px}.wax{right:auto;left:58%;bottom:12%}.seal{width:70px;height:70px;font-size:30px}}
-.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
-.duo a{display:flex;flex-direction:column;gap:10px;padding:clamp(22px,3vw,32px);border-radius:18px;text-decoration:none;min-height:0;transition:transform .25s}
-.duo a:hover{transform:translateY(-4px)}
-.duo h3{font-size:var(--t-h3)}
-.duo p{margin:0;max-width:28em}
-.duo .link{margin-top:auto;align-self:flex-start}
-.duo .d{background:var(--dark);color:var(--linen)}.duo .d h3 em,.duo .d .link{color:var(--pink)}.duo .d p{color:#C9BDC0}.duo .d .tag{color:#B9A58C}
-.duo .l{background:var(--sand)}.duo .l p{color:var(--mute)}
-@media(max-width:760px){.duo{grid-template-columns:1fr}}
+/* abertura: o título cortado por uma grande barra diagonal */
+.hero{position:relative;overflow:hidden;padding:clamp(36px,5vw,72px) 0 calc(var(--cut) + clamp(36px,4vw,56px));clip-path:polygon(0 0,100% 0,100% calc(100% - var(--cut)),0 100%);background:var(--bg)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px);align-items:center;min-height:min(70vh,560px)}
+.hero h1{font-size:clamp(40px,4.6vw + 18px,84px);line-height:.98;letter-spacing:-.035em;margin:16px 0 18px}
+.hero h1 em{color:var(--acc);font-variation-settings:"SOFT" 100,"WONK" 1}
+.hero .lead{font-size:clamp(16px,.4vw + 14.5px,18px);color:var(--mute);max-width:32em;margin-bottom:24px}
+.hero .lead strong{color:var(--ink);font-weight:500}
+.acts{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.slashbg{position:absolute;top:-10%;bottom:-10%;left:max(56%,calc(50% + 140px));right:-25%;background:var(--accB);transform:skewX(-18deg);transform-origin:bottom;z-index:0}
+.fwrap{position:relative;z-index:1;justify-self:end;width:min(100%,460px)}
+.frame{position:relative;width:100%;aspect-ratio:4/5;background:var(--deep);clip-path:polygon(18% 0,100% 0,82% 100%,0 100%);display:grid;place-items:center;overflow:hidden}
+.frame .scr{width:66%;margin-left:6%;aspect-ratio:3/4;background:var(--paper);border-radius:10px;padding:18px;display:flex;flex-direction:column;gap:10px;transform:rotate(-4deg);box-shadow:0 30px 50px -20px rgba(0,0,0,.6);color:var(--deep)}
+.scr .bar{display:flex;gap:5px}.scr .bar i{width:8px;height:8px;border-radius:50%;background:oklch(80% .03 28)}.scr .bar i:first-child{background:var(--accB)}
+.scr .t{font:400 clamp(26px,2.6vw,38px)/.95 var(--serif);font-variation-settings:"SOFT" 100,"WONK" 1;letter-spacing:-.02em;margin-top:6px}.scr .t em{color:var(--accB)}
+.scr .l{height:7px;border-radius:4px;background:oklch(82% .03 28)}.scr .l.s{width:60%}
+.scr .img{flex:1;border-radius:8px;background:repeating-linear-gradient(-18deg,oklch(86% .03 28) 0 2px,transparent 2px 12px),oklch(89% .03 28);position:relative;overflow:hidden}
+.scr .img::after{content:"";position:absolute;width:55%;aspect-ratio:1;border-radius:50%;background:var(--accB);right:-10%;bottom:-12%}
+.scr .btn{height:26px;width:46%;background:var(--deep);clip-path:polygon(6px 0,100% 0,calc(100% - 6px) 100%,0 100%)}
+.bubble{position:absolute;z-index:2;left:-8%;bottom:12%;background:var(--paper);color:var(--deep);font:14px/1.4 var(--mono);padding:12px 16px;border-radius:14px 14px 14px 4px;box-shadow:0 18px 30px -16px rgba(0,0,0,.5);max-width:250px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr;min-height:0}.fwrap{justify-self:center;width:min(82%,340px)}.slashbg{top:auto;height:44%;bottom:0;left:30%;right:-30%}.bubble{left:-4%;font-size:13px;max-width:220px}}
 </style>
-
-<section class="intro"><div class="wrap">
- <div>
-  <p class="eyebrow">Estúdio de sites · @gioh.web</p>
-  <h1>Sites e sistemas <em class="w">sob medida</em> pra pequenos negócios.</h1>
-  <p class="lead">A gioh/ é o estúdio da Nanda. Faz sites institucionais, landing pages, lojas e sistemas pensados pro seu negócio, e continua cuidando deles depois.</p>
-  <div class="btns" style="margin-bottom:22px"><a class="btn" href="contato.html">Pedir orçamento <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a><a class="btn ghost" href="portfolio.html">Ver portfólio</a></div>
-  <div class="mini"><span>Atendimento pelo Instagram</span><a href="https://www.instagram.com/gioh.web/" target="_blank" rel="noopener">@gioh.web</a></div>
+<section class="hero">
+ <div class="slashbg" aria-hidden="true"></div>
+ <div class="wrap">
+  <div>
+   <p class="path">~/<b>gioh</b>/início</p>
+   <h1>Sites e sistemas <em>sob medida</em> pra pequenos negócios.</h1>
+   <p class="lead">A gioh/ é o estúdio da Nanda. Faz <strong>sites institucionais, landing pages, lojas e sistemas</strong> pensados pro seu negócio, e continua cuidando deles depois.</p>
+   <div class="acts"><a class="btn" href="contato.html">Pedir orçamento <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a><a class="btn ghost" href="portfolio.html">Ver portfólio</a></div>
+  </div>
+  <div class="fwrap" aria-hidden="true">
+   <div class="frame"><div class="scr"><div class="bar"><i></i><i></i><i></i></div><div class="t">Seu <em>site</em>, com a sua cara.</div><div class="l"></div><div class="l s"></div><div class="img"></div><div class="btn"></div></div></div>
+   <div class="bubble">Oii, queria um orçamento pro meu site :)</div>
+  </div>
  </div>
- <nav aria-label="Neste site">
-  <p class="tag">Neste site</p>
-  <ul class="sum"><li><a href="servicos.html"><b>Serviços</b><span>Os quatro tipos de projeto e pra quem é cada um</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li><li><a href="portfolio.html"><b>Portfólio</b><span>Trabalhos por categoria e a história de cada cliente</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li><li><a href="como-funciona.html"><b>Como funciona</b><span>As etapas e o que separar em cada uma</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li><li><a href="gestao.html"><b>Plano de gestão</b><span>Quem cuida do site depois que ele vai pro ar</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li><li><a href="sobre.html"><b>Sobre</b><span>Quem é a Nanda e de onde vem o nome</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li></ul>
- </nav>
-</div></section>
-
-
-<section class="scene" aria-label="Colagem com um site, um celular e uma mensagem de cliente">
- <div class="paper-grid" data-speed=".08" aria-hidden="true"></div>
- <p class="bigword" data-x=".35" aria-hidden="true">sob <em>medida</em> · sob <em>medida</em></p>
- <div class="wrap sc" aria-hidden="true">
-  <div class="L win" data-speed="-.12"><div class="shot"><div class="bar"><i></i><i></i><i></i><span>seu negócio · site</span></div><div class="mock" style="background:#1C2740;color:#F4EFE7;--a:#D8A7A0"><div class="mnav"><b>Seu Negócio</b><i></i><i></i><i></i><em></em></div><div class="mhero"><div><div class="t">Seu <em>site</em></div><div class="ln"></div><div class="ln s"></div><div class="b"></div></div><div class="mimg"></div></div><div class="mcards"><div></div><div></div><div></div></div></div></div></div>
-  <div class="L ph" data-speed="-.3"><div class="phone"><div class="sc2"><div class="pn">Sua <em>marca</em></div><div class="pl"></div><div class="pl s"></div><div class="pc"></div><div class="pc"></div><div class="pb"></div></div></div></div>
-  <div class="L ch" data-speed="-.45"><span class="chip">Oii, queria um orçamento pro meu site :)</span></div>
-  <div class="L ch2" data-speed="-.2"><span class="chip wine">Oi! Me conta do seu negócio?</span></div>
-  <div class="L st" data-speed="-.55"><div class="stamp"><div><span>sem</span><b>template</b><span>pronto</span></div></div></div>
-  <div class="L wax" data-speed="-.65"><div class="seal">g/</div></div>
- </div>
- <div class="wrap cap"><p class="eyebrow">Do primeiro oi ao site no ar</p><a class="link" href="como-funciona.html">Ver como funciona <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
 </section>
 
-<section class="sec"><div class="wrap">
- <div class="shead"><div><p class="eyebrow">O que eu faço</p><h2>Serviços</h2></div><a class="link" href="servicos.html#comparar">Não sabe qual é o seu? Compare <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
- <div class="rows"><a href="servicos.html#institucional"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg><b>Site institucional</b><span>Seu negócio explicado do jeito certo: quem você é, o que faz e como falar com você.</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a><a href="servicos.html#landing"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 14h8M10 17h4"/></svg><b>Landing page</b><span>Uma página só, focada em uma coisa: vender um serviço, lançar algo, captar contatos.</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a><a href="servicos.html#loja"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><b>Loja virtual</b><span>Pra quem quer vender pela internet com uma vitrine organizada e fácil de comprar.</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a><a href="servicos.html#sistemas"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><b>Sistemas sob medida</b><span>Fichas, cadastros, áreas restritas. Ferramentas que organizam o dia a dia do seu negócio.</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
+<style>
+/* índice do site como lista de pastas */
+.dir{padding:clamp(40px,5vw,64px) 0}
+.dir .wrap{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(24px,5vw,72px);align-items:start}
+.dir h2{font-size:clamp(28px,2.2vw + 18px,44px);margin-top:10px}
+.ls{list-style:none;margin:0;padding:0;border-top:1.5px solid var(--ink)}
+.ls a{display:grid;grid-template-columns:minmax(150px,.9fr) minmax(0,1.6fr) auto;gap:16px;align-items:center;padding:13px 8px;border-bottom:1px solid var(--line);text-decoration:none;position:relative;overflow:hidden;isolation:isolate}
+.ls a::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--accB);transform:translateX(-115%) skewX(-18deg);transform-origin:left;transition:transform .45s var(--ease)}
+.ls a:hover::before,.ls a:focus-visible::before{transform:translateX(0) skewX(0)}
+.ls a:hover,.ls a:focus-visible{color:var(--paper)}
+.ls a:hover .d,.ls a:focus-visible .d{color:color-mix(in oklch,var(--paper) 80%,transparent)}
+.ls .n{font:500 16px var(--mono)}.ls .n b{color:var(--acc);font-weight:500;transition:color .2s}.ls a:hover .n b{color:var(--accL)}
+.ls .d{font-size:14.5px;color:var(--mute);transition:color .2s}
+.ls .c{font:12px var(--mono);color:var(--mute)}.ls a:hover .c{color:var(--accL)}
+@media(max-width:820px){.dir .wrap{grid-template-columns:1fr}.ls a{grid-template-columns:1fr auto;gap:2px 12px}.ls .d{grid-column:1}.ls .c{grid-row:1/3;grid-column:2}}
+</style>
+<section class="dir" aria-labelledby="neste"><div class="wrap">
+ <div><p class="path">~/gioh/</p><h2 id="neste">Neste <em style="color:var(--acc)">site</em></h2></div>
+ <ul class="ls">
+  <li><a href="servicos.html"><span class="n"><b>/</b>serviços</span><span class="d">Os quatro tipos de projeto e pra quem é cada um</span><span class="c">4 itens</span></a></li>
+  <li><a href="portfolio.html"><span class="n"><b>/</b>portfólio</span><span class="d">Trabalhos por categoria e a história de cada cliente</span><span class="c">4 projetos</span></a></li>
+  <li><a href="como-funciona.html"><span class="n"><b>/</b>como-funciona</span><span class="d">As etapas e o que separar em cada uma</span><span class="c">4 etapas</span></a></li>
+  <li><a href="gestao.html"><span class="n"><b>/</b>gestão</span><span class="d">Quem cuida do site depois que ele vai pro ar</span><span class="c">plano anual</span></a></li>
+  <li><a href="sobre.html"><span class="n"><b>/</b>sobre</span><span class="d">Quem é a Nanda e de onde vem o nome</span><span class="c">1 página</span></a></li>
+ </ul>
 </div></section>
 
-<section class="sec alt"><div class="wrap">
- <div class="shead"><div><p class="eyebrow">Passo a passo</p><h2>Como funciona</h2></div><a class="link" href="como-funciona.html">O que separar em cada etapa <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
- <ol class="flow"><li><b>Conversa</b><span>Você me conta do seu negócio, do seu público e do que espera do site.</span></li><li><b>Proposta</b><span>Eu organizo as ideias, defino com você o que entra no site e mando o orçamento com tudo descrito.</span></li><li><b>Criação</b><span>Monto o visual e o conteúdo e te mostro tudo antes de publicar.</span></li><li><b>No ar</b><span>Publico o site, confiro se está tudo funcionando no celular e no computador e te explico como ele funciona.</span></li></ol>
+<style>
+/* serviços como pastas, numa faixa com cortes diagonais */
+.cutband{background:var(--bg2);clip-path:polygon(0 var(--cut),100% 0,100% calc(100% - var(--cut)),0 100%);padding:calc(var(--cut) + clamp(28px,4vw,48px)) 0}
+.shead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:10px 24px;margin-bottom:clamp(20px,3vw,32px)}
+.shead h2{font-size:clamp(28px,2.2vw + 18px,44px);margin-top:8px}
+.slink{font:500 14px var(--mono);color:var(--acc);text-decoration:none;position:relative;padding:6px 0}
+.slink::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1.5px;background:currentColor;transform-origin:right;transition:transform .35s var(--ease)}
+.slink:hover::after{transform:scaleX(0)}
+.folders{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.fold{position:relative;background:var(--card);padding:30px 22px 22px;text-decoration:none;display:flex;flex-direction:column;gap:8px;transition:transform .3s var(--ease);clip-path:polygon(0 14px,38% 14px,calc(38% + 14px) 0,100% 0,100% 100%,0 100%);min-height:220px}
+.fold:hover{transform:translateY(-6px)}
+.fold .p{font:500 13px var(--mono);color:var(--acc)}
+.fold h3{font-size:clamp(21px,1vw + 16px,26px)}
+.fold p{font-size:14.5px;color:var(--mute);margin:0}
+.fold .go{margin-top:auto;font:12px var(--mono);color:var(--mute);display:flex;justify-content:space-between}
+.fold .go i{font-style:normal;color:var(--acc);transition:transform .3s var(--ease)}.fold:hover .go i{transform:translateX(4px)}
+@media(max-width:1000px){.folders{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.folders{grid-template-columns:1fr}.fold{min-height:0}}
+</style>
+<section id="servicos" class="cutband"><div class="wrap">
+ <div class="shead"><div><p class="path">~/gioh/<b>serviços</b>/</p><h2>O que eu <em style="color:var(--acc)">faço</em></h2></div><a class="slink" href="servicos.html#comparar">comparar serviços →</a></div>
+ <div class="folders"><a class="fold" href="servicos.html#institucional"><span class="p">/institucional</span><h3>Site institucional</h3><p>Seu negócio explicado do jeito certo: quem você é, o que faz e como falar com você.</p><span class="go"><span>ver detalhes</span><i>→</i></span></a><a class="fold" href="servicos.html#landing"><span class="p">/landing</span><h3>Landing page</h3><p>Uma página só, focada em uma coisa: vender um serviço, lançar algo, captar contatos.</p><span class="go"><span>ver detalhes</span><i>→</i></span></a><a class="fold" href="servicos.html#loja"><span class="p">/loja</span><h3>Loja virtual</h3><p>Pra quem quer vender pela internet com uma vitrine organizada e fácil de comprar.</p><span class="go"><span>ver detalhes</span><i>→</i></span></a><a class="fold" href="servicos.html#sistemas"><span class="p">/sistemas</span><h3>Sistemas sob medida</h3><p>Fichas, cadastros, áreas restritas. Ferramentas que organizam o dia a dia do seu negócio.</p><span class="go"><span>ver detalhes</span><i>→</i></span></a></div>
 </div></section>
 
-<section class="sec"><div class="wrap duo">
- <a class="d" href="gestao.html"><p class="tag" style="margin:0">Plano anual de gestão</p><h3>Depois do site <em>no ar</em></h3><p>Atualizações, acompanhamento e alguém pra chamar quando surgir dúvida.</p><span class="link">Conhecer o plano <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span></a>
- <a class="l" href="sobre.html"><p class="tag" style="margin:0">Quem faz</p><h3>Prazer, <em class="w">Nanda</em>.</h3><p>A pessoa por trás da gioh/, e por que o nome tem uma barra.</p><span class="link">Ler sobre <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span></a>
+<style>
+/* portfólio: chamada sem nomes de clientes, só as categorias */
+.port{padding:clamp(44px,5vw,72px) 0}
+.port .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.port h2{font-size:clamp(32px,3vw + 18px,56px);margin:10px 0 14px}
+.port p{color:var(--mute);max-width:30em}
+.hcats{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.hcats a{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 20px;background:var(--card);text-decoration:none;font:500 15px var(--mono);clip-path:polygon(0 0,100% 0,calc(100% - 14px) 100%,0 100%);transition:padding .3s var(--ease),background .2s}
+.hcats a:hover{padding-left:30px;background:var(--bg2)}
+.hcats a b{color:var(--acc);font-weight:500}
+.hcats small{font:12px var(--mono);color:var(--mute)}
+@media(max-width:820px){.port .wrap{grid-template-columns:1fr}}
+</style>
+<section id="portfolio" class="port"><div class="wrap">
+ <div><p class="path">~/gioh/<b>portfólio</b>/</p><h2>Trabalhos <em style="color:var(--acc)">por pasta</em></h2><p>Cada categoria guarda os projetos daquele tipo, com a história da cliente, o desafio e o que foi feito.</p><a class="btn ghost" href="portfolio.html">Abrir portfólio</a></div>
+ <ul class="hcats"><li><a href="portfolio.html#institucional"><span><b>/</b>sites-institucionais</span><small>1 projeto</small></a></li><li><a href="portfolio.html#landing"><span><b>/</b>landing-pages</span><small>1 projeto</small></a></li><li><a href="portfolio.html#portal"><span><b>/</b>portais</span><small>1 projeto</small></a></li><li><a href="portfolio.html#sistema"><span><b>/</b>sistemas-sob-medida</span><small>1 projeto</small></a></li></ul>
 </div></section>
 
-<section class="strip"><div class="wrap">
- <p><span class="tag" style="margin:0 0 6px;display:block;color:#F2DCE2">Tem um projeto em mente?</span><b>Me conta do seu negócio. O orçamento é sem compromisso.</b></p>
- <div class="btns"><a class="btn" href="contato.html">Montar minha mensagem <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
+<style>
+/* como funciona em formato de conversa */
+.chat{background:var(--deep);color:var(--paper);clip-path:polygon(0 var(--cut),100% 0,100% 100%,0 100%);padding:calc(var(--cut) + clamp(28px,4vw,48px)) 0 clamp(48px,6vw,80px)}
+.chat .path{color:oklch(70% .02 25)}.chat .path b{color:var(--accL)}
+.chat h2{font-size:clamp(28px,2.2vw + 18px,44px);margin:8px 0 6px}.chat h2 em{color:var(--accL)}
+.chat .sub{color:oklch(78% .02 25);margin-bottom:clamp(24px,3vw,36px)}
+.thread{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 32px}
+.turn{display:flex;flex-direction:column;gap:8px}
+.q,.a{max-width:92%;padding:12px 16px;font-size:15px;line-height:1.45}
+.q{align-self:flex-start;background:oklch(30% .02 20);border-radius:16px 16px 16px 4px;font-family:var(--mono);font-size:13.5px;color:oklch(88% .015 30)}
+.a{align-self:flex-end;background:var(--accB);border-radius:16px 16px 4px 16px}
+.a b{display:block;font:400 20px/1.1 var(--serif);font-variation-settings:"SOFT" 100,"WONK" 1;margin-bottom:4px}
+.typing{display:inline-flex;gap:4px;align-items:center;margin-top:20px;font:12px var(--mono);color:oklch(70% .02 25)}
+.typing i{width:6px;height:6px;border-radius:50%;background:var(--accL);animation:tp 1.2s infinite}.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes tp{0%,60%,100%{opacity:.3;transform:none}30%{opacity:1;transform:translateY(-3px)}}
+@media(max-width:820px){.thread{grid-template-columns:1fr}}
+</style>
+<section id="como" class="chat"><div class="wrap">
+ <p class="path">~/gioh/<b>como-funciona</b></p>
+ <h2>Do primeiro <em>oi</em> ao site no ar</h2>
+ <p class="sub">Quatro etapas, contadas do jeito que elas acontecem: conversando.</p>
+ <div class="thread"><div class="turn"><p class="q">Por onde a gente começa?</p><p class="a"><b>1/ Conversa</b>Você me conta do seu negócio, do seu público e do que espera do site.</p></div><div class="turn"><p class="q">E quanto vai custar?</p><p class="a"><b>2/ Proposta</b>Eu organizo as ideias, defino com você o que entra no site e mando o orçamento com tudo descrito.</p></div><div class="turn"><p class="q">Vou poder ver antes?</p><p class="a"><b>3/ Criação</b>Monto o visual e o conteúdo e te mostro tudo antes de publicar.</p></div><div class="turn"><p class="q">E quando fica pronto?</p><p class="a"><b>4/ No ar</b>Publico o site, confiro se está tudo funcionando no celular e no computador e te explico como ele funciona.</p></div></div>
+ <p class="typing" aria-hidden="true"><i></i><i></i><i></i>&nbsp;gioh/ está digitando…</p>
 </div></section>
+
+<style>
+/* gestão + sobre: dois cartões com canto cortado */
+.duo{padding:clamp(44px,5vw,72px) 0}
+.duo .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.card{position:relative;display:flex;flex-direction:column;gap:10px;padding:clamp(22px,3vw,34px);text-decoration:none;clip-path:polygon(0 0,calc(100% - 36px) 0,100% 36px,100% 100%,0 100%);transition:transform .3s var(--ease)}
+.card:hover{transform:translateY(-4px)}
+.card h3{font-size:clamp(24px,1.6vw + 16px,36px)}
+.card p{margin:0;max-width:28em}
+.card .slink{align-self:flex-start;margin-top:8px}
+.c1{background:var(--accB);color:var(--paper)}.c1 .path,.c1 p{color:oklch(88% .04 15)}.c1 .path b{color:var(--paper)}.c1 .slink{color:var(--paper)}
+.c2{background:var(--card)}.c2 p{color:var(--mute)}
+@media(max-width:760px){.duo .wrap{grid-template-columns:1fr}}
+</style>
+<section class="duo"><div class="wrap">
+ <a id="gestao" class="card c1" href="gestao.html"><p class="path" style="margin:0">~/gioh/<b>gestão</b></p><h3>Depois do site <em>no ar</em></h3><p>Atualizações, acompanhamento e alguém pra chamar quando surgir dúvida, o ano todo.</p><span class="slink">conhecer o plano →</span></a>
+ <a id="sobre" class="card c2" href="sobre.html"><p class="path" style="margin:0">~/gioh/<b>sobre</b></p><h3>Prazer, <em style="color:var(--acc)">Nanda</em>.</h3><p>A pessoa por trás da gioh/, e por que o nome tem uma barra.</p><span class="slink">ler sobre →</span></a>
+</div></section>
+
+<style>
+/* contato: campo de mensagem */
+.msg{padding:clamp(40px,5vw,64px) 0 calc(var(--cut) + clamp(40px,5vw,64px));background:var(--bg2);clip-path:polygon(0 0,100% var(--cut),100% 100%,0 100%);padding-top:calc(var(--cut) + clamp(32px,4vw,48px))}
+.msg h2{font-size:clamp(32px,3vw + 18px,56px);margin:8px 0 18px}
+.field{display:flex;align-items:center;gap:10px;max-width:640px;background:var(--card);padding:8px 8px 8px 20px;border-radius:999px;box-shadow:0 0 0 1px var(--line)}
+.field span{flex:1;font:14.5px var(--mono);color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.field span::after{content:"";display:inline-block;width:2px;height:1.1em;background:var(--acc);vertical-align:-3px;margin-left:2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+</style>
+<section id="contato" class="msg"><div class="wrap">
+ <p class="path">~/gioh/<b>contato</b></p>
+ <h2>Vamos <em style="color:var(--acc)">conversar?</em></h2>
+ <div class="field"><span>Oii, queria um orçamento pro meu site</span><a class="btn" href="contato.html">Montar mensagem <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
+</div></section>
+<script>
+{
+const bg=document.querySelector('.slashbg');
+if(bg && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+ let t=false;const r=()=>{t=false;bg.style.translate=`0 ${(scrollY*.12).toFixed(1)}px`};
+ addEventListener('scroll',()=>{if(!t){t=true;requestAnimationFrame(r)}},{passive:true});
+}
+}
+</script>
+
+
 </main>
 <footer class="foot"><div class="wrap">
  <div class="cols">
@@ -158,7 +204,7 @@
   <div><h4>A gioh/</h4><ul><li><a href="portfolio.html">Portfólio</a></li><li><a href="como-funciona.html">Como funciona</a></li><li><a href="como-funciona.html#duvidas">Dúvidas</a></li><li><a href="sobre.html">Sobre</a></li></ul></div>
   <div><h4>Contato</h4><ul><li><a href="contato.html">Pedir orçamento</a></li><li><a href="https://www.instagram.com/gioh.web/" target="_blank" rel="noopener">@gioh.web</a></li></ul></div>
  </div>
- <div style="overflow:hidden"><p class="mark" data-x="-.25" aria-hidden="true">gioh<b>/</b></p></div>
+ <div style="overflow:hidden"><p class="mark" aria-hidden="true">gioh<b data-rot>/</b></p></div>
  <div class="base"><span>© <span class="yr">2026</span> gioh/ · sites sob medida</span><a href="#conteudo">Voltar ao topo ↑</a></div>
 </div></footer>
 <script src="main.js"></script>

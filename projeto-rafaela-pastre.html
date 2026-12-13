@@ -8,20 +8,20 @@
 <meta name="description" content="Site de uma advogada com a identidade visual da marca, em azul-marinho com detalhes rosé, pra passar confiança logo na primeira tela.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..700,0..100,0..1;1,9..144,300..700,0..100,0..1&family=Inter+Tight:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<div class="prog" aria-hidden="true"><i id="prog"></i></div>
 <header class="top"><div class="wrap">
   <a class="logo" href="index.html" aria-label="gioh/ — página inicial">gioh<b>/</b></a>
-  <nav class="menu" id="menu" aria-label="Principal"><ul><li><a href="index.html">Início</a></li><li><a href="servicos.html">Serviços</a></li><li><a href="portfolio.html">Portfólio</a></li><li><a href="como-funciona.html">Como funciona</a></li><li><a href="gestao.html">Plano de gestão</a></li><li><a href="sobre.html">Sobre</a></li></ul><a class="btn" href="contato.html">Pedir orçamento</a></nav>
-  <div class="btns" style="gap:8px"><a class="btn cta" href="contato.html">Pedir orçamento</a>
-  <button class="burger" aria-expanded="false" aria-controls="menu"><span aria-hidden="true"></span><b>Menu</b></button></div>
+  <nav class="trail" aria-label="Principal"><a href="index.html">início</a><span aria-hidden="true">/</span><a href="servicos.html">serviços</a><span aria-hidden="true">/</span><a href="portfolio.html" aria-current="page">portfólio</a><span aria-hidden="true">/</span><a href="como-funciona.html">como-funciona</a><span aria-hidden="true">/</span><a href="gestao.html">gestão</a><span aria-hidden="true">/</span><a href="sobre.html">sobre</a></nav>
+  <a class="btn cta" href="contato.html">Pedir orçamento <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
 </div></header>
 <main id="conteudo">
 <section class="phead"><div class="wrap">
- <nav class="crumbs" aria-label="Você está em"><a href="index.html">Início</a><span aria-hidden="true">/</span><a href="portfolio.html">Portfólio</a><span aria-hidden="true">/</span><span aria-current="page">Rafaela Pastre</span></nav>
+ <nav class="crumbs" aria-label="Você está em"><a href="index.html">~/gioh</a><span aria-hidden="true">/</span><a href="portfolio.html">portfólio</a><span aria-hidden="true">/</span><a href="portfolio.html#institucional">institucional</a><span aria-hidden="true">/</span><span aria-current="page">rafaela-pastre</span></nav>
  <p class="tag" style="color:var(--wine)">Site institucional</p><h1>Rafaela Pastre, <em class="w">advocacia</em></h1><p class="lead">Site de uma advogada com a identidade visual da marca, em azul-marinho com detalhes rosé, pra passar confiança logo na primeira tela.</p>
  <ul class="chips" style="margin-top:24px"><li>Institucional</li><li>Identidade visual</li><li>Responsivo</li></ul>
  <div style="margin-top:32px;max-width:560px"><dl class="ficha"><dt>Cliente</dt><dd>Rafaela Pastre</dd><dt>Área</dt><dd>Advocacia</dd><dt>Projeto</dt><dd>Site institucional</dd></dl></div>
@@ -47,8 +47,8 @@
 </div></section>
 <style>.pn{display:grid;grid-template-columns:1fr auto 1fr;gap:16px}.pn a{display:flex;flex-direction:column;gap:4px;text-decoration:none;padding:18px 0}.pn a:hover .nm{color:var(--wine)}.pn .tag{margin:0}.pn .nm{font:400 clamp(26px,3vw,40px)/1 var(--serif);transition:color .2s}.pn .all{text-align:center}@media(max-width:640px){.pn{grid-template-columns:1fr 1fr}.pn .all{display:none}}</style>
 <section class="strip"><div class="wrap">
- <p><span class="tag" style="margin:0 0 6px;display:block;color:#F2DCE2">Tem um projeto em mente?</span><b>Me conta do seu negócio. O orçamento é sem compromisso.</b></p>
- <div class="btns"><a class="btn" href="contato.html">Montar minha mensagem <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
+ <p><span class="tag" style="margin:0 0 6px;display:block;color:#F2DCE2">~/gioh/contato</span><b>Vamos <em>conversar?</em></b></p>
+ <a class="sfield" href="contato.html"><span>Oii, queria um orçamento pro meu site</span><b>Montar mensagem <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></b></a>
 </div></section>
 </main>
 <footer class="foot"><div class="wrap">
@@ -58,7 +58,7 @@
   <div><h4>A gioh/</h4><ul><li><a href="portfolio.html">Portfólio</a></li><li><a href="como-funciona.html">Como funciona</a></li><li><a href="como-funciona.html#duvidas">Dúvidas</a></li><li><a href="sobre.html">Sobre</a></li></ul></div>
   <div><h4>Contato</h4><ul><li><a href="contato.html">Pedir orçamento</a></li><li><a href="https://www.instagram.com/gioh.web/" target="_blank" rel="noopener">@gioh.web</a></li></ul></div>
  </div>
- <div style="overflow:hidden"><p class="mark" data-x="-.25" aria-hidden="true">gioh<b>/</b></p></div>
+ <div style="overflow:hidden"><p class="mark" aria-hidden="true">gioh<b data-rot>/</b></p></div>
  <div class="base"><span>© <span class="yr">2026</span> gioh/ · sites sob medida</span><a href="#conteudo">Voltar ao topo ↑</a></div>
 </div></footer>
 <script src="main.js"></script>

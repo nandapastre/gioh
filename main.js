@@ -32,7 +32,6 @@ document.querySelectorAll('.rv').forEach(el => {
 
 // Parallax: camadas com data-speed (vertical) e data-x (horizontal)
 const reduce = matchMedia('(prefers-reduced-motion: reduce)');
-document.querySelectorAll('.phead h1').forEach(h => h.dataset.speed = '.12');
 const layers = [...document.querySelectorAll('[data-speed],[data-x]')];
 if (layers.length && !reduce.matches) {
   let ticking = false;
@@ -53,6 +52,18 @@ if (layers.length && !reduce.matches) {
   addEventListener('resize', ask);
   run();
 }
+
+// Barra de leitura e a "/" do rodapé que gira
+const prog = document.getElementById('prog'), rot = document.querySelector('[data-rot]');
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+let pt = false;
+const runP = () => { pt = false;
+  const max = document.documentElement.scrollHeight - innerHeight, p = max > 0 ? scrollY / max : 0;
+  if (prog) prog.style.setProperty('--p', (p * 100).toFixed(1) + '%');
+  if (rot && !still) rot.style.transform = `rotate(${(p * -30).toFixed(1)}deg)`;
+};
+addEventListener('scroll', () => { if (!pt) { pt = true; requestAnimationFrame(runP); } }, { passive: true });
+runP();
 
 // Animação de entrada
 const io = new IntersectionObserver(es => es.forEach(e => {
