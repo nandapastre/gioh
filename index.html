@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>gioh/ · sites sob medida</title>
+<meta name="claude:search" content="Página inicial do site de um pequeno estúdio de criação de sites, organizada como um sumário: apresentação curta, lista das páginas do site, grade de projetos, lista de serviços, etapas e atalhos para o plano de gestão e o sobre. Visual editorial em papel linho, títulos serifados e detalhes em vinho.">
+<meta name="description" content="A gioh/ cria sites institucionais, landing pages, lojas e sistemas sob medida para pequenos negócios.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html" aria-label="gioh/ — página inicial">gioh<b>/</b></a>
+  <nav class="menu" id="menu" aria-label="Principal"><ul><li><a href="index.html" aria-current="page">Início</a></li><li><a href="servicos.html">Serviços</a></li><li><a href="projetos.html">Projetos</a></li><li><a href="como-funciona.html">Como funciona</a></li><li><a href="gestao.html">Plano de gestão</a></li><li><a href="sobre.html">Sobre</a></li></ul><a class="btn" href="contato.html">Pedir orçamento</a></nav>
+  <div class="btns" style="gap:8px"><a class="btn cta" href="contato.html">Pedir orçamento</a>
+  <button class="burger" aria-expanded="false" aria-controls="menu"><span aria-hidden="true"></span><b>Menu</b></button></div>
+</div></header>
+<main id="conteudo">
+
+<style>
+.intro{padding:clamp(40px,6vw,80px) 0 clamp(48px,6vw,80px);border-bottom:1px solid var(--line)}
+.intro .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,96px);align-items:start}
+.intro h1{font-size:clamp(46px,5.6vw,84px);line-height:.95;letter-spacing:-.03em;margin-bottom:24px}
+.intro .lead{margin-bottom:28px}
+.sum{list-style:none;margin:0;padding:0;border-top:1.5px solid var(--ink)}
+.sum a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;align-items:center;padding:16px 4px;border-bottom:1px solid var(--line);text-decoration:none;transition:background .2s,padding .2s}
+.sum a:hover{background:var(--bg2);padding-inline:14px}
+.sum b{font:400 clamp(26px,2.6vw,34px)/1.05 var(--serif)}
+.sum span{grid-column:1;font-size:14.5px;color:var(--mute)}
+.sum .arr{grid-row:1/3;grid-column:2;color:var(--wine);width:22px;height:22px}
+.sum a:hover b{color:var(--wine)}
+.mini{display:flex;flex-wrap:wrap;gap:10px 22px;font-size:15px;color:var(--mute)}
+.mini a{color:var(--ink)}
+@media(max-width:860px){.intro .wrap{grid-template-columns:1fr}}
+.sec{padding:clamp(56px,8vw,96px) 0}
+.shead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:12px 24px;margin-bottom:clamp(28px,4vw,44px)}
+.shead h2{font-size:clamp(38px,5vw,64px)}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.g4 .pcard h3{font-size:clamp(24px,2.2vw,30px)}
+.g4 .pcard p:not(.tag){display:none}
+@media(max-width:1000px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.g4{grid-template-columns:1fr}}
+.rows{border-top:1.5px solid var(--ink)}
+.rows a{display:grid;grid-template-columns:52px minmax(0,1fr) minmax(0,1.3fr) auto;gap:20px;align-items:center;padding:20px 4px;border-bottom:1px solid var(--line);text-decoration:none;transition:background .2s}
+.rows a:hover{background:var(--bg2)}
+.rows svg.i{width:34px;height:34px;stroke:var(--wine);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.rows b{font:400 clamp(26px,2.6vw,34px)/1.05 var(--serif)}
+.rows span{color:var(--mute);font-size:15.5px}
+.rows .arr{color:var(--wine)}
+@media(max-width:760px){.rows a{grid-template-columns:40px minmax(0,1fr) auto}.rows span{grid-column:2}.rows .arr{grid-row:1/3;grid-column:3}.rows svg.i{grid-row:1/3}}
+.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;counter-reset:s}
+.flow li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;counter-increment:s;position:relative}
+.flow li::before{content:counter(s);font:italic 400 44px/1 var(--serif);color:var(--wine);display:block;margin-bottom:8px}
+.flow b{font:400 26px/1.1 var(--serif);display:block}
+.flow span{font-size:14.5px;color:var(--mute)}
+@media(max-width:860px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.show{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,3vw,40px)}
+.feat{text-decoration:none;display:flex;flex-direction:column;gap:22px}
+.feat .cap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end}
+.feat h3{font-size:clamp(34px,3.6vw,52px)}.feat .tag{color:var(--wine);margin-bottom:10px}.feat p:not(.tag){color:var(--mute);margin:0;font-size:15.5px}
+.side{display:grid;gap:18px;align-content:start}
+.prow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:center;text-decoration:none;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.prow:last-child{border:0}
+.prow h3{font-size:clamp(22px,2vw,28px);margin:6px 0 10px}.prow .tag{color:var(--wine);margin:0}
+.feat:hover h3,.prow:hover h3{color:var(--wine)}h3{transition:color .25s}
+@media(max-width:900px){.show{grid-template-columns:1fr}.feat .cap{grid-template-columns:1fr;gap:10px}}
+@media(max-width:480px){.prow{grid-template-columns:42% 1fr;gap:14px}}
+.scene{position:relative;overflow:hidden;background:var(--bg2);height:clamp(560px,86vh,820px);border-bottom:1px solid var(--line)}
+.paper-grid{position:absolute;inset:-20% 0;background:linear-gradient(var(--line) 1px,transparent 1px) 0 0/54px 54px,linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/54px 54px;opacity:.7}
+.bigword{position:absolute;left:0;top:50%;margin:0;translate:0 -50%;white-space:nowrap;font:400 clamp(140px,22vw,320px)/1 var(--serif);letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1.5px color-mix(in srgb,var(--wine) 45%,transparent)}
+.bigword em{-webkit-text-stroke:0;color:color-mix(in srgb,var(--wine) 14%,transparent)}
+.sc{position:relative;height:100%}
+.L{position:absolute;will-change:transform}
+.win{left:clamp(16px,6vw,90px);top:16%;width:min(62%,700px)}
+.ph{right:clamp(16px,8vw,130px);top:14%;width:clamp(130px,17vw,220px)}
+.phone{aspect-ratio:9/18.5;background:#141012;border-radius:34px;padding:9px;box-shadow:0 40px 60px -30px rgba(20,16,18,.6)}
+.sc2{height:100%;border-radius:26px;background:#F7F4EF;padding:26px 14px;display:flex;flex-direction:column;gap:9px;color:#1E1E1E}
+.pn{font:400 clamp(20px,2.2vw,28px)/.95 var(--serif)}.pn em{color:#8E2C48}
+.pl{height:7px;border-radius:4px;background:#1E1E1E;opacity:.15}.pl.s{width:65%}
+.pc{height:22%;border-radius:12px;background:#ECE6DE}.pb{margin-top:auto;height:30px;border-radius:15px;background:#141012}
+.ch{left:clamp(10px,3vw,40px);top:8%}.ch2{right:clamp(10px,24vw,330px);top:12%}
+.chip.wine{background:#8E2C48}.chip.wine::after{background:#8E2C48;left:auto;right:26px}
+.st{left:46%;bottom:12%;rotate:-6deg}
+.st .stamp>div{padding:20px 26px;gap:0;align-items:center;text-align:center;font:500 12px/1.3 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+.st b{font:italic 400 34px/1 var(--serif);letter-spacing:-.01em;text-transform:none;color:var(--wine);margin:4px 0}
+.wax{right:clamp(110px,22vw,320px);bottom:14%}
+.seal{width:96px;height:96px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#a84462,#8E2C48 55%,#6b1d34);display:grid;place-items:center;color:#F4EFE7;font:400 40px/1 var(--serif);box-shadow:0 14px 28px -12px rgba(110,25,50,.7),inset 0 0 0 6px rgba(255,255,255,.08);rotate:-12deg}
+.scene .cap>*{background-color:var(--bg2);padding:6px 10px;border-radius:6px}.scene .cap{z-index:3;position:absolute;left:0;right:0;bottom:22px;display:flex;justify-content:space-between;align-items:center;gap:16px}.scene .cap .eyebrow{margin:0}
+@media(max-width:760px){.scene{height:560px}.win{width:86%;left:4%;top:20%}.ph{width:110px;right:4%;top:34%}.ch{top:5%}.ch2{display:none}.st{left:6%;bottom:16%}.st b{font-size:26px}.wax{right:auto;left:58%;bottom:12%}.seal{width:70px;height:70px;font-size:30px}}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.duo a{display:flex;flex-direction:column;gap:12px;padding:clamp(28px,4vw,44px);border-radius:18px;text-decoration:none;min-height:280px;transition:transform .25s}
+.duo a:hover{transform:translateY(-4px)}
+.duo h3{font-size:clamp(36px,4vw,54px)}
+.duo p{margin:0;max-width:28em}
+.duo .link{margin-top:auto;align-self:flex-start}
+.duo .d{background:var(--dark);color:var(--linen)}.duo .d h3 em,.duo .d .link{color:var(--pink)}.duo .d p{color:#C9BDC0}.duo .d .tag{color:#B9A58C}
+.duo .l{background:var(--sand)}.duo .l p{color:var(--mute)}
+@media(max-width:760px){.duo{grid-template-columns:1fr}}
+</style>
+
+<section class="intro"><div class="wrap">
+ <div>
+  <p class="eyebrow">Estúdio de sites · @gioh.web</p>
+  <h1>Sites e sistemas <em class="w">sob medida</em> pra pequenos negócios.</h1>
+  <p class="lead">A gioh/ é o estúdio da Nanda. Faz sites institucionais, landing pages, lojas e sistemas pensados pro seu negócio, e continua cuidando deles depois.</p>
+  <div class="btns" style="margin-bottom:22px"><a class="btn" href="contato.html">Pedir orçamento <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a><a class="btn ghost" href="projetos.html">Ver projetos</a></div>
+  <div class="mini"><span>Atendimento pelo Instagram</span><a href="https://www.instagram.com/gioh.web/" target="_blank" rel="noopener">@gioh.web</a></div>
+ </div>
+ <nav aria-label="Neste site">
+  <p class="tag">Neste site</p>
+  <ul class="sum"><li><a href="servicos.html"><b>Serviços</b><span>Os quatro tipos de projeto e pra quem é cada um</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li><li><a href="projetos.html"><b>Projetos</b><span>4 trabalhos, com contexto e o que foi feito</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li><li><a href="como-funciona.html"><b>Como funciona</b><span>As etapas e o que separar em cada uma</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li><li><a href="gestao.html"><b>Plano de gestão</b><span>Quem cuida do site depois que ele vai pro ar</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li><li><a href="sobre.html"><b>Sobre</b><span>Quem é a Nanda e de onde vem o nome</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li></ul>
+ </nav>
+</div></section>
+
+
+<section class="scene" aria-label="Colagem com um site, um celular e uma mensagem de cliente">
+ <div class="paper-grid" data-speed=".08" aria-hidden="true"></div>
+ <p class="bigword" data-x=".35" aria-hidden="true">sob <em>medida</em> · sob <em>medida</em></p>
+ <div class="wrap sc" aria-hidden="true">
+  <div class="L win" data-speed="-.12"><div class="shot"><div class="bar"><i></i><i></i><i></i><span>rafaela pastre · advocacia</span></div><div class="mock" style="background:#1C2740;color:#F4EFE7;--a:#D8A7A0"><div class="mnav"><b>Rafaela Pastre</b><i></i><i></i><i></i><em></em></div><div class="mhero"><div><div class="t">Rafaela<br><em>Pastre</em></div><div class="ln"></div><div class="ln s"></div><div class="b"></div></div><div class="mimg"></div></div><div class="mcards"><div></div><div></div><div></div></div></div></div></div>
+  <div class="L ph" data-speed="-.3"><div class="phone"><div class="sc2"><div class="pn">Flávia <em>Balbo</em></div><div class="pl"></div><div class="pl s"></div><div class="pc"></div><div class="pc"></div><div class="pb"></div></div></div></div>
+  <div class="L ch" data-speed="-.45"><span class="chip">Oii, queria um orçamento pro meu site :)</span></div>
+  <div class="L ch2" data-speed="-.2"><span class="chip wine">Oi! Me conta do seu negócio?</span></div>
+  <div class="L st" data-speed="-.55"><div class="stamp"><div><span>sem</span><b>template</b><span>pronto</span></div></div></div>
+  <div class="L wax" data-speed="-.65"><div class="seal">g/</div></div>
+ </div>
+ <div class="wrap cap"><p class="eyebrow">Do primeiro oi ao site no ar</p><a class="link" href="como-funciona.html">Ver como funciona <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
+</section>
+<section class="sec"><div class="wrap">
+ <div class="shead"><div><p class="eyebrow">Trabalhos recentes</p><h2>Projetos</h2></div><a class="link" href="projetos.html">Ver todos com detalhes <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
+ <div class="show">
+  <a class="feat rv" href="projeto-rafaela-pastre.html"><div class="shot" aria-hidden="true"><div class="bar"><i></i><i></i><i></i><span>rafaela pastre · advocacia</span></div><div class="mock" style="background:#1C2740;color:#F4EFE7;--a:#D8A7A0"><div class="mnav"><b>Rafaela Pastre</b><i></i><i></i><i></i><em></em></div><div class="mhero"><div><div class="t">Rafaela<br><em>Pastre</em></div><div class="ln"></div><div class="ln s"></div><div class="b"></div></div><div class="mimg"></div></div><div class="mcards"><div></div><div></div><div></div></div></div></div>
+   <div class="cap"><div><p class="tag">Site institucional</p><h3>Rafaela Pastre, <em class="w">advocacia</em></h3></div><p>Site de uma advogada com a identidade visual da marca, em azul-marinho com detalhes rosé, pra passar confiança logo na primeira tela.</p></div></a>
+  <div class="side"><a class="prow rv" href="projeto-clube-inconfidentes.html"><div class="shot" aria-hidden="true"><div class="bar"><i></i><i></i><i></i><span>clube inconfidentes</span></div><div class="mock" style="background:#F1E8DA;color:#2A2024;--a:#8E2C48"><div class="mnav"><b>Clube Inconfidentes</b><i></i><i></i><i></i><em></em></div><div class="mhero"><div><div class="t">Clube do Livro<br><em>Inconfidentes</em></div><div class="ln"></div><div class="ln s"></div><div class="b"></div></div><div class="mimg"></div></div><div class="mcards"><div></div><div></div><div></div></div></div></div><div><p class="tag">Portal literário</p><h3>Clube do Livro <em class="w">Inconfidentes</em></h3><span class="link">Ver projeto <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span></div></a><a class="prow rv" href="projeto-flavia-balbo.html"><div class="shot" aria-hidden="true"><div class="bar"><i></i><i></i><i></i><span>flavia balbo · contabilidade</span></div><div class="mock" style="background:#F7F4EF;color:#1E1E1E;--a:#141012"><div class="mnav"><b>Flavia Balbo</b><i></i><i></i><i></i><em></em></div><div class="mhero"><div><div class="t">Flávia<br><em>Balbo</em></div><div class="ln"></div><div class="ln s"></div><div class="b"></div></div><div class="mimg"></div></div><div class="mcards"><div></div><div></div><div></div></div></div></div><div><p class="tag">Landing page</p><h3>Flávia Balbo, <em class="w">contabilidade</em></h3><span class="link">Ver projeto <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span></div></a><a class="prow rv" href="projeto-anamnese.html"><div class="shot" aria-hidden="true"><div class="bar"><i></i><i></i><i></i><span>anamnese · área protegida</span></div><div class="mock" style="background:#EFE7E2;color:#2B2124;--a:#8E2C48"><div class="mnav"><b>Anamnese</b><i></i><i></i><i></i><em></em></div><div class="mhero"><div><div class="t">Ficha de<br><em>anamnese</em></div><div class="ln"></div><div class="ln s"></div><div class="b"></div></div><div class="mimg"></div></div><div class="mcards"><div></div><div></div><div></div></div></div></div><div><p class="tag">Sistema sob medida</p><h3>Anamnese para <em class="w">esteticista</em></h3><span class="link">Ver projeto <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span></div></a></div>
+ </div>
+</div></section>
+
+<section class="sec alt"><div class="wrap">
+ <div class="shead"><div><p class="eyebrow">O que eu faço</p><h2>Serviços</h2></div><a class="link" href="servicos.html#comparar">Não sabe qual é o seu? Compare <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
+ <div class="rows"><a href="servicos.html#institucional"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg><b>Site institucional</b><span>Seu negócio explicado do jeito certo: quem você é, o que faz e como falar com você.</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a><a href="servicos.html#landing"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 14h8M10 17h4"/></svg><b>Landing page</b><span>Uma página só, focada em uma coisa: vender um serviço, lançar algo, captar contatos.</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a><a href="servicos.html#loja"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><b>Loja virtual</b><span>Pra quem quer vender pela internet com uma vitrine organizada e fácil de comprar.</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a><a href="servicos.html#sistemas"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><b>Sistemas sob medida</b><span>Fichas, cadastros, áreas restritas. Ferramentas que organizam o dia a dia do seu negócio.</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+ <div class="shead"><div><p class="eyebrow">Passo a passo</p><h2>Como funciona</h2></div><a class="link" href="como-funciona.html">O que separar em cada etapa <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
+ <ol class="flow"><li><b>Conversa</b><span>Você me conta do seu negócio, do seu público e do que espera do site.</span></li><li><b>Proposta</b><span>Eu organizo as ideias, defino com você o que entra no site e mando o orçamento com tudo descrito.</span></li><li><b>Criação</b><span>Monto o visual e o conteúdo e te mostro tudo antes de publicar.</span></li><li><b>No ar</b><span>Publico o site, confiro se está tudo funcionando no celular e no computador e te explico como ele funciona.</span></li></ol>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap duo">
+ <a class="d" href="gestao.html"><p class="tag" style="margin:0">Plano anual de gestão</p><h3>Depois do site <em>no ar</em></h3><p>Atualizações, acompanhamento e alguém pra chamar quando surgir dúvida.</p><span class="link">Conhecer o plano <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span></a>
+ <a class="l" href="sobre.html"><p class="tag" style="margin:0">Quem faz</p><h3>Prazer, <em class="w">Nanda</em>.</h3><p>A pessoa por trás da gioh/, e por que o nome tem uma barra.</p><span class="link">Ler sobre <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span></a>
+</div></section>
+
+<section class="strip"><div class="wrap">
+ <p><span class="tag" style="margin:0 0 6px;display:block;color:#F2DCE2">Tem um projeto em mente?</span><b>Me conta do seu negócio. O orçamento é sem compromisso.</b></p>
+ <div class="btns"><a class="btn" href="contato.html">Montar minha mensagem <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap">
+ <div class="cols">
+  <div><a class="logo" href="index.html">gioh<b>/</b></a><p style="margin-top:14px;max-width:22em">Sites, landing pages, lojas e sistemas sob medida, pensados pro seu negócio.</p></div>
+  <div><h4>Serviços</h4><ul><li><a href="servicos.html#institucional">Site institucional</a></li><li><a href="servicos.html#landing">Landing page</a></li><li><a href="servicos.html#loja">Loja virtual</a></li><li><a href="servicos.html#sistemas">Sistemas sob medida</a></li><li><a href="gestao.html">Plano de gestão</a></li></ul></div>
+  <div><h4>A gioh/</h4><ul><li><a href="projetos.html">Projetos</a></li><li><a href="como-funciona.html">Como funciona</a></li><li><a href="como-funciona.html#duvidas">Dúvidas</a></li><li><a href="sobre.html">Sobre</a></li></ul></div>
+  <div><h4>Contato</h4><ul><li><a href="contato.html">Pedir orçamento</a></li><li><a href="https://www.instagram.com/gioh.web/" target="_blank" rel="noopener">@gioh.web</a></li></ul></div>
+ </div>
+ <div style="overflow:hidden"><p class="mark" data-x="-.25" aria-hidden="true">gioh<b>/</b></p></div>
+ <div class="base"><span>© <span class="yr">2026</span> gioh/ · sites sob medida</span><a href="#conteudo">Voltar ao topo ↑</a></div>
+</div></footer>
+<script src="main.js"></script>
+</body>
+</html>
