@@ -331,3 +331,81 @@ body::before{content:"";position:fixed;inset:0;z-index:100;pointer-events:none;o
 .ficha dd{font-size:16px}
 @media(max-width:860px){.caso{grid-template-columns:1fr}.caso>.shot{position:static}}
 .caso>.shot{text-decoration:none;color:inherit}
+
+/* ============ escala de texto compacta ============
+   corpo 16px · escala Major Second no celular, Major Third no computador */
+:root{
+ --t-xs:12px;--t-sm:14px;--t-base:16px;
+ --t-lead:clamp(16px,.35vw + 14.6px,18px);
+ --t-h4:clamp(19px,.7vw + 16px,24px);
+ --t-h3:clamp(22px,1.2vw + 17px,30px);
+ --t-h2:clamp(28px,2.2vw + 19px,44px);
+ --t-h1:clamp(34px,3.2vw + 21px,58px);
+ --t-display:clamp(36px,3.8vw + 21px,64px);
+ --sp-sec:clamp(44px,5.5vw,80px);
+}
+body{font-size:var(--t-base);line-height:1.55}
+h1{font-size:var(--t-h1);line-height:1;letter-spacing:-.025em}
+h2{font-size:var(--t-h2);line-height:1.02}
+h3{font-size:var(--t-h3);line-height:1.08}
+.lead{font-size:var(--t-lead);line-height:1.55}
+section{padding:var(--sp-sec) 0}
+.catsec{padding:var(--sp-sec) 0}
+.phead{padding:clamp(28px,4vw,56px) 0 clamp(28px,4vw,48px)}
+.phead h1{margin-bottom:14px}
+.crumbs{margin-bottom:16px}
+.tag{margin-bottom:10px}
+.head{margin-bottom:clamp(24px,3vw,40px);gap:16px 32px}
+.hand{font-size:clamp(30px,2.6vw + 18px,44px)}
+/* cartões e blocos mais enxutos */
+.stamp>div{padding:20px 20px 18px;gap:8px}
+.stamp svg.i{width:32px;height:32px}
+.stamp h3,.svc h3{font-size:var(--t-h4)}
+.stamp p{font-size:15px}
+.box{padding:18px 20px}
+.dash li{padding:10px 0;font-size:var(--t-base)}
+.check{gap:8px}
+/* como funciona: etapas lado a lado e mais baixas */
+.stage{padding:clamp(22px,3vw,32px) 0;gap:clamp(16px,3vw,40px)}
+.stage .n{font-size:clamp(44px,4vw,64px)}
+.stage h3{font-size:var(--t-h3);margin-bottom:8px}
+.steps .n{font-size:clamp(40px,3.6vw,56px)}
+.steps>li{padding-top:18px}
+/* serviços */
+.cmp thead th{font-size:20px!important}
+.cmp th,.cmp td{padding:12px!important}
+/* portfólio */
+.caso h3{font-size:var(--t-h2);margin:4px 0 14px}
+.caso{padding-top:clamp(20px,3vw,32px)}
+.caso+.caso{margin-top:clamp(32px,4vw,56px)}
+.caso .tag[style]{margin-top:16px!important}
+.ficha dt,.ficha dd{padding:8px 0}
+.ficha dd{font-size:15px}
+/* faq */
+.faq summary{font-size:var(--t-h4);padding:14px 0}
+.faq summary::after{width:32px;height:32px;font-size:20px}
+.faq .a{padding-bottom:16px}
+/* páginas de projeto */
+.pn .nm{font-size:var(--t-h4)}
+.pull{font-size:var(--t-h2)}
+.paper{max-width:320px}
+/* fim de página e rodapé */
+.strip{padding:clamp(28px,3.5vw,44px) 0}
+.strip b{font-size:var(--t-h3)}
+.final h2{font-size:var(--t-display)}
+.foot{padding:clamp(40px,5vw,64px) 0 24px}
+.foot .cols{margin-bottom:32px}
+.foot .logo{font-size:40px}
+.foot .mark{font-size:clamp(80px,15vw,220px);margin-bottom:24px}
+/* contato */
+.form{gap:16px}
+.preview pre{min-height:110px}
+@media(max-width:600px){
+ .lead{line-height:1.5}
+ .stage .n{font-size:40px}
+ .svc{gap:14px}
+}
+.svcrow{grid-template-columns:minmax(0,.9fr) minmax(0,1fr)}
+.svcrow .box+.box{margin-top:12px}
+@media(min-width:1000px){.svcrow>div:last-child{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}.svcrow .box{margin:0!important}.svcrow>div:last-child>p{grid-column:1/-1;margin:4px 0 0!important}}
+@media(max-width:900px){.svcrow{grid-template-columns:1fr}}
